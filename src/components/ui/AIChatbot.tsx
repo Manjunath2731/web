@@ -1,7 +1,6 @@
 import { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { HiX, HiSparkles, HiPaperAirplane } from 'react-icons/hi';
-import { Button } from './Button';
 
 interface Message {
   id: string;
